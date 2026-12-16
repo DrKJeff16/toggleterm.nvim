@@ -13,7 +13,7 @@ local constants = lazy.require("toggleterm.constants")
 local api = vim.api
 local fmt = string.format
 local fn = vim.fn
-local if_nil = vim.fn.has("nvim-0.13") == 1 and vim.nonnil or vim.F.if_nil
+local if_nil = vim.nonnil or vim.F.if_nil ---@diagnostic disable-line:deprecated
 
 local mode = {
   INSERT = "i",

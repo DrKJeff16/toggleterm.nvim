@@ -15,7 +15,7 @@ local terms = lazy.require("toggleterm.terminal")
 local fn = vim.fn
 local fmt = string.format
 local api = vim.api
-local if_nil = vim.fn.has("nvim-0.13") == 1 and vim.nonnil or vim.F.if_nil
+local if_nil = vim.nonnil or vim.F.if_nil ---@diagnostic disable-line:deprecated
 
 local origin_window
 local persistent = {}

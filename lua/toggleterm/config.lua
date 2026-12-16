@@ -5,7 +5,7 @@ local utils = require("toggleterm.utils")
 local M = {}
 
 local fmt = string.format
-local if_nil = vim.fn.has("nvim-0.13") == 1 and vim.nonnil or vim.F.if_nil
+local if_nil = vim.nonnil or vim.F.if_nil ---@diagnostic disable-line:deprecated
 
 local function shade(color, factor) return colors.shade_color(color, factor) end
 
